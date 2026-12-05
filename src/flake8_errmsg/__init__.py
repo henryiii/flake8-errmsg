@@ -6,6 +6,8 @@ flake8-errmsg: Flake8 checker for raw string literals inside raises.
 
 from __future__ import annotations
 
+__lazy_modules__ = {"argparse", "collections.abc", "inspect", "pathlib", "traceback"}
+
 import argparse
 import ast
 import builtins
