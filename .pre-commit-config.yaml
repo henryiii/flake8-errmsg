@@ -49,6 +49,13 @@ repos:
         args: ["--fix", "--show-fixes"]
       - id: ruff-format
 
+  - repo: https://github.com/henryiii/flake8-lazy
+    rev: v1.0.0
+    hooks:
+      - id: flake8-lazy
+        args: [--apply=set]
+        files: ^src/
+
   - repo: https://github.com/pre-commit/mirrors-mypy
     rev: 41e691678310dfd3833f7ab4e180ddb014310356 # frozen: v2.3.0
     hooks:
